@@ -1,7 +1,7 @@
 # Awesome Binary Ninja Research 🥷
 
 ![Awesome](https://img.shields.io/badge/awesome-yes-blueviolet)
-![Papers](https://img.shields.io/badge/papers-20-blue)
+![Papers](https://img.shields.io/badge/papers-21-blue)
 ![Last Updated](https://img.shields.io/badge/last%20updated-2026-informational)
 
 A curated list of academic papers, theses, and workshop publications that use, integrate, or evaluate **[Binary Ninja](https://binary.ninja/)** as a reverse engineering / binary analysis platform.
