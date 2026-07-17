@@ -14,6 +14,7 @@ Sorted by year, most recent first.
 
 | Paper | Year |
 |---|---|
+| [Decompiling for Constant-Time Analysis](https://dl.acm.org/doi/10.1145/3798201) | 2026 |
 | [Bangr: Binary Ninja + angr](https://www.ndss-symposium.org/ndss-paper/bangr-binary-ninja-angr/) | 2026 |
 | [Assessing the Effectiveness of the Tigress Obfuscator Against MOPSA and BinaryNinja](https://dl.acm.org/doi/10.1145/3733817.3762702) | 2025 |
 | [Recover Function Signature from Combined Constraints](https://unpaywall.org/10.1145/3719027.3765089) | 2025 |
