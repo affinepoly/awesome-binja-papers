@@ -1,8 +1,8 @@
 # Awesome Binary Ninja Research 🥷
 
 ![Awesome](https://img.shields.io/badge/awesome-yes-blueviolet)
-![Papers](https://img.shields.io/badge/papers-21-blue)
-![Last Updated](https://img.shields.io/badge/last%20updated-2026-informational)
+![Papers](https://img.shields.io/badge/papers-26-blue)
+![Last Updated](https://img.shields.io/badge/last%20updated-Dec%202026-informational)
 
 A curated list of academic papers, theses, and workshop publications that use, integrate, or evaluate **[Binary Ninja](https://binary.ninja/)** as a reverse engineering / binary analysis platform.
 
@@ -14,12 +14,16 @@ Sorted by year, most recent first.
 
 | Paper | Year |
 |---|---|
-| [Decompiling for Constant-Time Analysis](https://dl.acm.org/doi/10.1145/3798201) | 2026 |
+| [From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries](https://arxiv.org/abs/2612.05213) | 2026 |
+| [Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries](https://arxiv.org/pdf/2611.33486) | 2026 |
+| [Does Representation Matter? Evaluating IRs for LLM-based Binary Decompilation](https://www.ndss-symposium.org/wp-content/uploads/bar2026-77.pdf) | 2026 |
+| [A Comparative Study of Program Graph Effectiveness for Binary Vulnerability Detection](https://www.cs.montana.edu/izurieta/pubs/NDSS2026.pdf) | 2026 |
 | [Bangr: Binary Ninja + angr](https://www.ndss-symposium.org/ndss-paper/bangr-binary-ninja-angr/) | 2026 |
+| [Decompiling for Constant-Time Analysis](https://dl.acm.org/doi/10.1145/3798201) | 2026 |
 | [Assessing the Effectiveness of the Tigress Obfuscator Against MOPSA and BinaryNinja](https://dl.acm.org/doi/10.1145/3733817.3762702) | 2025 |
 | [Recover Function Signature from Combined Constraints](https://unpaywall.org/10.1145/3719027.3765089) | 2025 |
 | [SALT4Decompile: Inferring Source-level Abstract Logic Tree for LLM-Based Binary Decompilation](https://arxiv.org/pdf/2509.14646) | 2025 |
-| [Decompiler Semantic Defects: An Empirical Study](https://www.usenix.org/system/files/atc25-yang-zao.pdf) | 2025 |
+| [Bin2Wrong: a Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers](https://www.usenix.org/conference/atc25/presentation/yang-zao) | 2025 |
 | [A New Framework of Software Obfuscation Evaluation Criteria](https://arxiv.org/pdf/2502.14093) | 2025 |
 | [SoK: Potentials and Challenges of Large Language Models for Reverse Engineering](https://arxiv.org/pdf/2509.21821) | 2025 |
 | [Binary Diff Summarization using Large Language Models](https://arxiv.org/pdf/2509.23970) | 2025 |
@@ -44,7 +48,8 @@ Contributions are welcome! If you know of an academic paper that uses Binary Nin
 To add a paper:
 1. Fork this repository
 2. Add your entry to the table, keeping it sorted by year (most recent first)
-3. Open a pull request with a short note on where/how Binary Ninja is used in the paper
+3. Update the paper count badge at the top
+4. Open a pull request with a short note on where/how Binary Ninja is used in the paper
 
 Please make sure the paper is:
 * A genuine academic publication (conference, workshop, journal, thesis, or arXiv preprint)
